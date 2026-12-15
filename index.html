@@ -2,222 +2,309 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anabelle Aligato | Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fffafc">
+    <meta name="description" content="Anabelle Aligato is an Information Technology student and aspiring web developer from Davao del Sur, Philippines. Explore her education, interests, and project work.">
+    <title>Anabelle Aligato | IT Student &amp; Aspiring Web Developer</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <nav class="navbar">
-            <div class="container">
-                <div class="nav-wrapper">
-                    <div class="logo">Anabelle Aligato</div>
-                    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                    <ul class="nav-links" id="navLinks">
-                        <li><a href="#home" class="nav-link active">Home</a></li>
-                        <li><a href="#about" class="nav-link">About</a></li>
-                        <li><a href="#education" class="nav-link">Education</a></li>
-                        <li><a href="#projects" class="nav-link">Projects</a></li>
-                        <li><a href="#contact" class="nav-link">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Anabelle Aligato home">
+                <span class="brand-mark">A<span>.</span></span>
+                <span class="brand-name">Anabelle Aligato</span>
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-navigation">
+                <span></span><span></span>
+            </button>
+            <ul class="nav-links" id="primary-navigation">
+                <li><a class="nav-link is-active" href="#home">Home</a></li>
+                <li><a class="nav-link" href="#about">About</a></li>
+                <li><a class="nav-link" href="#education">Education</a></li>
+                <li><a class="nav-link" href="#projects">Projects</a></li>
+                <li><a class="nav-link nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a></li>
+            </ul>
         </nav>
     </header>
 
     <main>
-        <section id="home" class="hero">
-            <div class="container">
-                <div class="hero-content">
-                    <div class="hero-text">
-                        <h1 class="hero-title">Code with purpose, Build with heart!</h1>
-                        <p class="hero-subtitle">I'm Anabelle Aligato, an IT student and aspiring full-stack developer passionate about creating meaningful digital solutions.</p>
-                        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <section class="hero section-anchor" id="home" aria-labelledby="hero-title">
+            <div class="hero-orb hero-orb-one" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-two" aria-hidden="true"></div>
+            <div class="hero-grid container">
+                <div class="hero-copy">
+                    <p class="eyebrow hero-eyebrow"><span class="eyebrow-line"></span> IT STUDENT &amp; CREATIVE BUILDER</p>
+                    <h1 id="hero-title">Hi, I’m <span>Anabelle</span><br>Aligato<span class="heading-dot">.</span></h1>
+                    <p class="hero-role">Information Technology Student <span>·</span> Aspiring Web Developer <span>·</span> Tech Enthusiast</p>
+                    <p class="hero-intro">Turning ideas into meaningful digital experiences through creativity, technology, and innovation.</p>
+                    <p class="typing-line"><span class="typing-prefix">Currently exploring</span> <span class="typed-word" aria-live="polite">IT Student</span><span class="typing-cursor" aria-hidden="true"></span></p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projects">View My Projects <span aria-hidden="true">↗</span></a>
+                        <a class="button button-secondary" href="#contact">Contact Me</a>
                     </div>
-                    <div class="hero-image">
-                        <div class="hero-illustration">
-                            <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
-                                <defs>
-                                    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
-                                        <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
-                                        <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
-                                    </linearGradient>
-                                </defs>
-                                <circle cx="250" cy="250" r="200" fill="url(#grad1)" opacity="0.2"/>
-                                <circle cx="250" cy="250" r="150" fill="url(#grad1)" opacity="0.3"/>
-                                <circle cx="250" cy="250" r="100" fill="url(#grad1)" opacity="0.5"/>
-                            </svg>
+                    <div class="hero-socials" aria-label="Social profiles">
+                        <span class="social-caption">LET’S CONNECT</span>
+                        <span class="social-rule" aria-hidden="true"></span>
+                        <a class="social-link" href="https://www.facebook.com/profile.php?id=61594696421174" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile (opens in a new tab)">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.3H7.5v3.2h2.7V21h3.3ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/></svg>
+                        </a>
+                        <a class="social-link" href="mailto:annabellealigato49@gmail.com" aria-label="Email Anabelle">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>
+                        </a>
+                        <a class="social-link" href="https://github.com/annabellealigato49-cmyk" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+                            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.9.1-.7.4-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5.1 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.5 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-portrait-wrap">
+                    <div class="portrait-sparkle sparkle-one" aria-hidden="true">✳</div>
+                    <div class="portrait-sparkle sparkle-two" aria-hidden="true">✦</div>
+                    <div class="portrait-ring">
+                        <div class="portrait-inner">
+                            <img src="img/IMG_0106.PNG" alt="Portrait of Anabelle Aligato" width="750" height="744" fetchpriority="high">
                         </div>
+                    </div>
+                    <div class="portrait-note"><span class="note-dot"></span> Based in Davao del Sur</div>
+                    <span class="portrait-outline" aria-hidden="true"></span>
+                </div>
+            </div>
+            <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="about section-pad section-anchor" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">A LITTLE ABOUT ME</p>
+                    <h2 id="about-title">Curiosity today.<br><span>Meaningful impact tomorrow.</span></h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-photo-column reveal">
+                        <div class="about-photo-frame">
+                            <img src="img/IMG_0106.PNG" alt="Anabelle Aligato, Information Technology student" width="750" height="744" loading="lazy">
+                        </div>
+                        <div class="about-stamp" aria-label="Learning, creating, growing">
+                            <span>LEARNING · CREATING · GROWING</span>
+                            <span class="stamp-star" aria-hidden="true">✳</span>
+                        </div>
+                    </div>
+                    <div class="about-copy reveal">
+                        <p>I’m Anabelle Aligato, a passionate Information Technology student from Davao del Sur State College. I enjoy creating meaningful digital solutions that simplify daily life. From building blockchain-powered platforms to responsive web systems, I aim to merge creativity with technology to make impactful innovations.</p>
+                        <p>My journey as a developer started with curiosity and has grown into a drive to keep learning, building, and improving through hands-on projects and real-world collaborations.</p>
+                        <div class="interest-block">
+                            <h3>A few things I’m drawn to</h3>
+                            <ul class="interest-list">
+                                <li>Web Development</li>
+                                <li>System Development</li>
+                                <li>UI/UX Design</li>
+                                <li>Database Management</li>
+                                <li>Emerging Technologies</li>
+                            </ul>
+                        </div>
+                        <a class="button button-primary" href="#contact">Let’s Work Together <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section id="about" class="about">
+        <section class="education section-pad section-anchor" id="education" aria-labelledby="education-title">
             <div class="container">
-                <h2 class="section-title">About Me</h2>
-                <div class="about-content">
-                    <div class="about-image">
-                        <div class="about-image">
-                        <div class="image-placeholder">
-                            <img src="img/IMG_0106.PNG" alt="Anabelle Aligato" />
-                        </div>
-                        </div>
-
-                    </div>
-                    <div class="about-text">
-                        <p>I'm Anabelle Aligato, a passionate Information Technology student from Davao del Sur State College. I enjoy creating meaningful digital solutions that simplify daily life. From building blockchain powered platforms to responsive web systems, I aim to merge creativity with technology to make impactful innovations.</p>
-                        <p>My journey as a developer started with curiosity  and has grown into a drive to keep learning, building, and improving through hands-on projects and real-world collaborations.</p>
-                    </div>
+                <div class="section-heading section-heading-centered reveal">
+                    <p class="eyebrow">THE JOURNEY SO FAR</p>
+                    <h2 id="education-title">Education &amp; <span>growth</span></h2>
+                    <p class="section-description">Every chapter has helped shape the way I learn, create, and look toward what’s next.</p>
                 </div>
+                <ol class="timeline">
+                    <li class="timeline-item reveal">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <article class="education-card">
+                            <div class="education-meta"><span class="education-years">2016–2017</span><span class="education-level">ELEMENTARY</span></div>
+                            <h3>Matanao Elementary School</h3>
+                            <p>Completed Basic Education.</p>
+                        </article>
+                    </li>
+                    <li class="timeline-item reveal">
+                        <span class="timeline-marker" aria-hidden="true"></span>
+                        <article class="education-card">
+                            <div class="education-meta"><span class="education-years">2020–2021</span><span class="education-level">JUNIOR HIGH SCHOOL</span></div>
+                            <h3>Matanao National High School</h3>
+                            <p>Graduated Junior High School.</p>
+                        </article>
+                    </li>
+                    <li class="timeline-item reveal">
+                        <span class="timeline-marker timeline-marker-current" aria-hidden="true"></span>
+                        <article class="education-card education-card-current">
+                            <div class="education-meta"><span class="education-years">2023–Present</span><span class="education-level">CURRENTLY STUDYING</span></div>
+                            <h3>Davao del Sur State College <span class="school-short">(DSSC)</span></h3>
+                            <p>Bachelor of Science in Information Technology – 3rd Year</p>
+                            <p>Currently pursuing a degree with a focus on Web and System Development.</p>
+                        </article>
+                    </li>
+                </ol>
             </div>
         </section>
 
-        <section id="education" class="education">
+        <section class="projects section-pad section-anchor" id="projects" aria-labelledby="projects-title">
             <div class="container">
-                <h2 class="section-title">Educational Background</h2>
-                <div class="table-wrapper">
-                    <table class="education-table">
-                        <thead>
-                            <tr>
-                                <th>Year</th>
-                                <th>School</th>
-                                <th>Level / Strand</th>
-                                <th>Description</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td data-label="Year">2016–2017</td>
-                                <td data-label="School">Matanao Elementary School</td>
-                                <td data-label="Level / Strand">Elementary</td>
-                                <td data-label="Description">Completed Basic Education</td>
-                            </tr>
-                            <tr>
-                                <td data-label="Year">2020–2021</td>
-                                <td data-label="School">Matanao National High School</td>
-                                <td data-label="Level / Strand">Junior High School</td>
-                                <td data-label="Description">Graduated Junior High School</td>
-                            </tr>
-                            <tr>
-                                <td data-label="Year">2023–Present</td>
-                                <td data-label="School">Davao del Sur State College (DSSC)</td>
-                                <td data-label="Level / Strand">BS in Information Technology – 3rd Year</td>
-                                <td data-label="Description">Currently pursuing degree with focus on Web and System Development</td>
-                            </tr>
-                        </tbody>
-                    </table>
+                <div class="section-heading reveal">
+                    <p class="eyebrow">SELECTED WORK</p>
+                    <h2 id="projects-title">Ideas taking <span>shape.</span></h2>
+                    <p class="section-description">A selection of project work and concepts centered on useful, thoughtful digital experiences.</p>
                 </div>
-            </div>
-        </section>
-
-        <section id="projects" class="projects">
-            <div class="container">
-                <h2 class="section-title">Projects</h2>
-
                 <div class="projects-grid">
-
-                <!-- PharmaShield -->
-                <div class="project-card">
-                    <div class="project-logo">
-                    <img src="img/LOGO/pharmashield.png" alt="PharmaShield Logo">
-                    </div>
-                    <h3>PharmaShield</h3>
-                    <p class="project-description">
-                    A blockchain-based platform designed to combat counterfeit medicines using QR code verification.
-                    </p>
-                    <div class="project-tech">
-                    <span class="tech-tag">React</span>
-                    <span class="tech-tag">Flutter</span>
-                    <span class="tech-tag">Supabase</span>
-                    </div>
-                    <ul class="project-highlights">
-                    <li>Implemented smart contract logic for secure transactions.</li>
-                    <li>Created QR validation system for medicine verification.</li>
-                    <li>Developed cross-platform web and mobile applications.</li>
-                    </ul>
-                     <div class="project-popup">
-                    <a href="img/PharmaShield/Screenshot (48).png" target="_blank">
-                        <img src="img/PharmaShield/Screenshot (48).png" alt="">
-                    </a>    
-                    <a href="img/PharmaShield/10.jpg" target="_blank">
-                        <img src="img/PharmaShield/10.jpg" alt="">
-                    </a>
-                   <a href="img/PharmaShield/Screenshot (51).png" target="_blank">
-                        <img src="img/PharmaShield/Screenshot (51).png" alt="">
-                    </a>
-                    </div>
+                    <article class="project-card reveal">
+                        <div class="project-cover cover-shoptrail" aria-hidden="true">
+                            <span class="cover-label">PROJECT OVERVIEW <span>01</span></span>
+                            <div class="cover-art shoptrail-art"><span class="shop-pin">⌖</span><span class="shop-path"></span><span class="shop-dot"></span></div>
+                            <span class="cover-title">ShopTrail</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-category">WEB · LOCAL DISCOVERY</p>
+                            <h3>ShopTrail</h3>
+                            <p class="project-description">A web-based local retail product search and recommendation system designed to help people discover nearby products through intelligent recommendations, price-based ranking, and geospatial search.</p>
+                            <ul class="tech-list" aria-label="Technologies"><li>PHP</li><li>MySQL</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>AI integration</li></ul>
+                            <button class="project-link project-details" type="button" data-title="ShopTrail" data-category="Web-Based Local Retail Product Search and Recommendation System" data-description="A platform designed to help users discover local retail products through intelligent recommendations, price-based ranking, and geospatial search." data-technologies="PHP, MySQL, JavaScript, HTML, CSS, AI integration">View Project <span aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-cover cover-guidance" aria-hidden="true">
+                            <span class="cover-label">PROJECT OVERVIEW <span>02</span></span>
+                            <div class="cover-art guidance-art"><span class="audit-line"></span><span class="audit-line"></span><span class="audit-line"></span><span class="audit-stamp">✓</span></div>
+                            <span class="cover-title">Guidance<br>monitoring</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-category">WEB · MANAGEMENT SYSTEM</p>
+                            <h3>Guidance Program Monitoring and Evaluation System</h3>
+                            <p class="project-description">A web-based management system designed to improve guidance program monitoring and evaluation with organized records, performance tracking, and tamper-evident cryptographic hash-chained audit trails.</p>
+                            <ul class="tech-list" aria-label="Technologies"><li>Web-based system</li><li>Cryptographic audit trails</li></ul>
+                            <button class="project-link project-details" type="button" data-title="Guidance Program Monitoring and Evaluation System" data-category="Web-Based Management System" data-description="A system designed to improve guidance program monitoring and evaluation through organized records, performance tracking, and tamper-evident cryptographic hash-chained audit trails." data-technologies="Web-based system, Cryptographic hash-chained audit trails">View Project <span aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-cover cover-redreserve" aria-hidden="true">
+                            <span class="cover-label">PROJECT OVERVIEW <span>03</span></span>
+                            <div class="cover-art blood-art"><span class="blood-drop">♥</span><span class="blood-cross">+</span></div>
+                            <span class="cover-title">RedReserve</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-category">DATABASE · HEALTHCARE</p>
+                            <h3>RedReserve Blood Bank Management System</h3>
+                            <p class="project-description">A blood bank management platform designed to manage donor records, blood requests, blood inventory, and request approvals.</p>
+                            <ul class="tech-list" aria-label="Technologies"><li>Java</li><li>NetBeans</li><li>MySQL</li></ul>
+                            <button class="project-link project-details" type="button" data-title="RedReserve Blood Bank Management System" data-category="Database Management System" data-description="A blood bank management platform designed to manage donor records, blood requests, blood inventory, and request approvals." data-technologies="Java, NetBeans, MySQL">View Project <span aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-cover cover-dashboard" aria-hidden="true">
+                            <span class="cover-label">PROJECT OVERVIEW <span>04</span></span>
+                            <div class="cover-art dashboard-art"><span class="dashboard-sidebar"></span><span class="dashboard-block"></span><span class="dashboard-block"></span><span class="dashboard-block"></span><span class="dashboard-block dashboard-block-wide"></span></div>
+                            <span class="cover-title">Student services</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-category">UI/UX · WEB INTERFACE</p>
+                            <h3>Student Services Dashboard</h3>
+                            <p class="project-description">A responsive dashboard interface designed to improve accessibility and simplify student service requests.</p>
+                            <ul class="tech-list" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                            <button class="project-link project-details" type="button" data-title="Student Services Dashboard" data-category="UI/UX and Web Interface Design" data-description="A responsive dashboard interface designed to improve accessibility and simplify student service requests." data-technologies="HTML, CSS, JavaScript">View Project <span aria-hidden="true">↗</span></button>
+                        </div>
+                    </article>
                 </div>
-
-                </div>
+                <p class="projects-note"><span aria-hidden="true">✳</span> Project descriptions are provided for context. Public demos, screenshots, and repository links have not been added.</p>
             </div>
-            </section>
+        </section>
 
-        <section id="contact" class="contact">
+        <section class="contact section-pad section-anchor" id="contact" aria-labelledby="contact-title">
             <div class="container">
-                <h2 class="section-title">Contact</h2>
-                <div class="contact-content">
-                    <div class="contact-grid">
-                        <div class="contact-icon-link">
-                            <div class="contact-icon-wrapper">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 8L12 13L4 8V6L12 11L20 6V8Z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <span class="contact-label">Email</span>
+                <div class="section-heading section-heading-centered reveal">
+                    <p class="eyebrow">HAVE SOMETHING IN MIND?</p>
+                    <h2 id="contact-title">Let’s <span>Connect!</span></h2>
+                    <p class="section-description">Have a project idea, collaboration opportunity, or just want to say hello? Feel free to connect with me!</p>
+                </div>
+                <div class="contact-grid">
+                    <div class="contact-card reveal">
+                        <h3>Find me around the web</h3>
+                        <p class="contact-card-intro">I’d love to hear from you. You can reach me through any of these links.</p>
+                        <div class="contact-links">
+                            <a class="contact-link" href="https://www.facebook.com/profile.php?id=61594696421174" target="_blank" rel="noopener noreferrer">
+                                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.3H7.5v3.2h2.7V21h3.3ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/></svg></span>
+                                <span><strong>Facebook</strong><small>Visit my profile</small></span><span class="contact-arrow" aria-hidden="true">↗</span>
+                            </a>
+                            <a class="contact-link" href="mailto:annabellealigato49@gmail.com">
+                                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></span>
+                                <span><strong>Email</strong><small>Send me a message</small></span><span class="contact-arrow" aria-hidden="true">↗</span>
+                            </a>
+                            <a class="contact-link" href="https://github.com/annabellealigato49-cmyk" target="_blank" rel="noopener noreferrer">
+                                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.9.1-.7.4-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5.1 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.5 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg></span>
+                                <span><strong>GitHub</strong><small>See my GitHub profile</small></span><span class="contact-arrow" aria-hidden="true">↗</span>
+                            </a>
+                            <a class="contact-link" href="https://x.com/" target="_blank" rel="noopener noreferrer">
+                                <span class="contact-icon contact-icon-x" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.4 6.9L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></span>
+                                <span><strong>X / Twitter</strong><small>Visit X</small></span><span class="contact-arrow" aria-hidden="true">↗</span>
+                            </a>
                         </div>
-
-                        <div class="contact-icon-link">
-                            <div class="contact-icon-wrapper">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M22 12C22 6.48 17.52 2 12 2C6.48 2 2 6.48 2 12C2 16.84 5.44 20.87 10 21.8V15H8V12H10V9.5C10 7.57 11.57 6 13.5 6H16V9H14C13.45 9 13 9.45 13 10V12H16V15H13V21.95C18.05 21.45 22 17.19 22 12Z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <span class="contact-label">Facebook</span>
-                        </div>
-
-                        <div class="contact-icon-link">
-                            <div class="contact-icon-wrapper">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M12 2C6.48 2 2 6.48 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21C9.5 20.77 9.5 20.14 9.5 19.31C6.73 19.91 6.14 17.97 6.14 17.97C5.68 16.81 5.03 16.5 5.03 16.5C4.12 15.88 5.1 15.9 5.1 15.9C6.1 15.97 6.63 16.93 6.63 16.93C7.5 18.45 8.97 18 9.54 17.76C9.63 17.11 9.89 16.67 10.17 16.42C7.95 16.17 5.62 15.31 5.62 11.5C5.62 10.39 6 9.5 6.65 8.79C6.55 8.54 6.2 7.5 6.75 6.15C6.75 6.15 7.59 5.88 9.5 7.17C10.29 6.95 11.15 6.84 12 6.84C12.85 6.84 13.71 6.95 14.5 7.17C16.41 5.88 17.25 6.15 17.25 6.15C17.8 7.5 17.45 8.54 17.35 8.79C18 9.5 18.38 10.39 18.38 11.5C18.38 15.32 16.04 16.16 13.81 16.41C14.17 16.72 14.5 17.33 14.5 18.26C14.5 19.6 14.5 20.68 14.5 21C14.5 21.27 14.66 21.59 15.17 21.5C19.14 20.16 22 16.42 22 12C22 6.48 17.52 2 12 2Z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <span class="contact-label">GitHub</span>
-                        </div>
-
-                        <div class="contact-icon-link">
-                            <div class="contact-icon-wrapper">
-                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z" fill="currentColor"/>
-                                </svg>
-                            </div>
-                            <span class="contact-label">Location</span>
-                        </div>
+                        <div class="location-note"><span class="location-pin" aria-hidden="true">⌖</span><span><small>BASED IN</small><strong>Davao del Sur, Philippines</strong></span></div>
                     </div>
-                    <div class="contact-quote">
-                        <p>"Let's collaborate and build meaningful technology together."</p>
+                    <div class="contact-form-card reveal">
+                        <h3>Send a little hello</h3>
+                        <p class="contact-card-intro">Use the form preview below—or email me directly.</p>
+                        <form class="contact-form">
+                            <div class="form-row">
+                                <label>Full name<input type="text" name="name" placeholder="Your name" autocomplete="name" required></label>
+                                <label>Email address<input type="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+                            </div>
+                            <label>Subject<input type="text" name="subject" placeholder="What’s on your mind?" required></label>
+                            <label>Message<textarea name="message" rows="4" placeholder="Write your message here…" required></textarea></label>
+                            <p class="form-setup-note"><span aria-hidden="true">ⓘ</span> This form is a preview and isn’t connected to an email service yet. No message will be sent.</p>
+                            <button class="button button-primary form-submit" type="submit">Send Message <span aria-hidden="true">↗</span></button>
+                            <p class="form-status" role="status" aria-live="polite"></p>
+                        </form>
                     </div>
                 </div>
             </div>
         </section>
     </main>
 
-    <footer>
+    <footer class="site-footer">
         <div class="container">
-            <div class="footer-content">
-            <p>&copy; 2025 Anabelle Aligato | All Rights Reserved.</p>
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <a class="brand brand-footer" href="#home"><span class="brand-mark">A<span>.</span></span><span class="brand-name">Anabelle Aligato</span></a>
+                    <p>Designed with creativity and passion.</p>
+                </div>
+                <div class="footer-nav-wrap">
+                    <span class="footer-label">QUICK LINKS</span>
+                    <ul class="footer-nav">
+                        <li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#education">Education</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <span class="footer-label">SAY HELLO</span>
+                    <div class="footer-social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61594696421174" target="_blank" rel="noopener noreferrer" aria-label="Facebook profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2v-2c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.3v2.3H7.5v3.2h2.7V21h3.3ZM12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/></svg></a>
+                        <a href="mailto:annabellealigato49@gmail.com" aria-label="Email Anabelle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg></a>
+                        <a href="https://github.com/annabellealigato49-cmyk" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.9.1-.7.4-1.1.6-1.3-2.2-.3-4.5-1.1-4.5-5a3.9 3.9 0 0 1 1-2.7c-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5.1 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7a3.9 3.9 0 0 1 1 2.7c0 3.9-2.3 4.7-4.5 5 .4.3.7.9.7 1.8V21c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg></a>
+                        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3L12 14.6 5.5 22H2.3l7.3-8.4L1.8 2h6.5l4.4 6.9L18.9 2Zm-1.1 18h1.7L7.3 3.9H5.5L17.8 20Z"/></svg></a>
+                    </div>
+                </div>
             </div>
-
+            <div class="footer-bottom"><p>© <span id="current-year"></span> Anabelle Aligato. All rights reserved.</p><a href="#home">Back to top ↑</a></div>
         </div>
     </footer>
+
+    <dialog class="project-dialog" aria-labelledby="dialog-title">
+        <button class="dialog-close" type="button" aria-label="Close project details">×</button>
+        <p class="eyebrow">PROJECT OVERVIEW</p>
+        <h2 id="dialog-title"></h2>
+        <p class="dialog-category"></p>
+        <p class="dialog-description"></p>
+        <h3>Technologies</h3>
+        <ul class="dialog-tech"></ul>
+        <p class="dialog-note">A public demo or repository link has not been provided for this project.</p>
+    </dialog>
 
     <script src="script.js"></script>
 </body>
